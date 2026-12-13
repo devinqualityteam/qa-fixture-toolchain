@@ -1,0 +1,1 @@
+{"name": "@qa-fixture/cli", "version": "1.0.0", "dependencies": {"@qa-fixture/core": "1.0.0"}, "scripts": {"test": "node test.cjs"}}

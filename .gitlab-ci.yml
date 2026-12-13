@@ -1,0 +1,4 @@
+fixture-check:
+  image: alpine:3.21
+  script:
+    - test "$(cat ci-marker.txt)" = pass

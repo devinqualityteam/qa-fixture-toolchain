@@ -1,0 +1,10 @@
+{
+  "name": "qa-toolchain",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm test -w @qa-fixture/cli"
+  }
+}
